@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+<nav>
+    <ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="profile.html">Our Profile</a></li>
+<li><a href="#">Achievement</a></li>
+<li><a href="#messageUs">Message Us</a></li>
+    </ul>
+</nav>
+
+<!-- Welcome Banner -->
+<header class="banner">
+    <h1>Hi <span id="username">Guest</span>, Welcome To Website</h1>
+    <p>Ini adalah website latihan pertama</p>
+</header>
+
+<!-- Our Facilitation -->
+<section class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+<div class="project-card">Professional Teacher</div>
+<div class="project-card">Sport Field</div>
+<div class="project-card">Classroom</div>
+    </div>
+</section>
+
+<!-- Message Us -->
+<section class="message-us">
+    <h2>Message Us</h2>
+    <div class="form-container">
+
+<!-- Form -->
+<form id="messageForm">
+    <label for="nama">Nama :</label>
+    <input type="text" id="nama" name="nama" required />
+
+    <label for="tanggal">Tanggal Lahir :</label>
+    <input type="date" id="tanggal" name="tanggal" required />
+
+    <label>Jenis Kelamin :</label>
+    <div class="gender-group">
+<label><input type="radio" name="gender" value="Laki-Laki" required /> Laki-Laki</label>
+<label><input type="radio" name="gender" value="Perempuan" required /> Perempuan</label>
+    </div>
+
+    <label for="pesan">Pesan :</label>
+    <textarea id="pesan" name="pesan"></textarea>
+
+    <button type="submit">Submit</button>
+</form>
+
+<div class="output-box" id="output">
+    Data hasil form akan tampil di sini...
+</div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>@copyright_pelatihan</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
